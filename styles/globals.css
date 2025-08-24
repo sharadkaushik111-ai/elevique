@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html, body { background-color: #050a12; color: #fff; scroll-behavior: smooth; }
+body::before { content: ''; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-image: radial-gradient(circle at 80% 20%, rgba(57, 255, 213, 0.15), transparent 30%), radial-gradient(circle at 10% 80%, rgba(8, 146, 171, 0.2), transparent 40%); background-repeat: no-repeat; z-index: -2; opacity: 0.8; animation: slow-pan 60s linear infinite alternate; }
+body::after { content: ''; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-image: linear-gradient(rgba(255,255,255,0.01) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.01) 1px, transparent 1px); background-size: 20px 20px; z-index: -2; }
+@keyframes slow-pan { 0% { background-position: 0% 0%, 100% 100%; } 100% { background-position: 100% 100%, 0% 0%; } }
+*::-webkit-scrollbar { width: 8px; }
+*::-webkit-scrollbar-track { background: #0d121c; }
+*::-webkit-scrollbar-thumb { background: #1d2a3e; border-radius: 10px; }
+*::-webkit-scrollbar-thumb:hover { background: #2b3f5c; }
